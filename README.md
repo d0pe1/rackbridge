@@ -1,5 +1,11 @@
 # rackbridge
 
+> **The VCV Rack modules moved.** SEND, RECV, LINK, CLOCKS and VOICE are now part of the
+> **d0pe.labs** plugin: https://github.com/d0pe1/d0pelabs (VCV Library: one plugin per brand).
+> This repository stays the home of the DAW-side VST3 plug-ins and the shared core; the Rack
+> plugin code here is kept for its history. Old patches can be converted with
+> `tools/migrate_patch.sh` in the d0pelabs repository.
+
 Audio, MIDI and clock between **VCV Rack** (standalone) and a DAW on the same
 computer, with each program on its own audio device. No multi-client ASIO driver,
 virtual cable or loopback device: audio travels through shared memory, resampled
